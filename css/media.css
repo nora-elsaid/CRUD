@@ -1,0 +1,90 @@
+/* sm */
+@media (max-width: 640px) {
+  h1{
+    font-size: 32px;
+    line-height: 39px;
+  }
+  .header-text p{
+    font-size: 18px;
+    line-height: 28px;
+  }
+  .rocket{
+    font-size: 12px;
+    padding: 7px 14px;
+  
+  }
+  .div-btn{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .header-right{
+    width: 80%;
+    margin-inline: auto;
+  }
+  .right-img{
+    margin-block: 24px;
+    /* width: 80%; */
+  }
+  .icon-code,.icon-mobile{
+    width: 75px;
+    height: 75px;
+  }
+  .right-img img{
+    max-width: 100%;
+  }
+  .title{
+    font-size: 26px;
+  }
+  .title-desc{
+    font-size: 18px;
+    /* line-height: 25px; */
+  }
+  .contact .section-header h2{
+    font-size: 42px;
+  }
+  .form-name{
+    flex-direction: column;
+  }
+  .form-email{
+    flex-direction: column;
+  }
+
+  .agree{
+    font-size: 10px;
+    font-weight: 400;
+    
+  }
+  .budget-option{
+    display: block;
+    min-width: 100%;
+    margin-bottom: 8px;
+  }
+  .footer-top{
+    flex-direction: column;
+  }
+  .footer-top{
+    flex-direction: column;
+  }
+}
+/* md */
+@media (min-width: 768px) {
+  .div-btn{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+}
+/* lg */
+@media (min-width: 1024px) {
+ 
+}
+/* xl */
+@media (min-width: 1280px) {
+  
+}
+/* xxl */
+@media (min-width: 1536px) {
+}
+
